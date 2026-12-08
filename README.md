@@ -48,4 +48,4 @@ Tipos sugeridos: `ALUNO`, `PROFESSOR`, `SECRETARIA`.
 - GET `/api/professores/{professorId}/disciplinas`
 
 ## Observações
-Protótipo acadêmico para laboratório. Para produção, completar controle de autorização por perfil, token de sessão (JWT), validação de DTOs, tratamento de erros centralizado e notificações ao sistema de cobrança.
+Protótipo acadêmico para laboratório. Para produção, completar controle de autorização por perfil, token de sessão (JWT), validação de DTOs, tratamento de erros centralizado e notificações ao sistema de cobrança
